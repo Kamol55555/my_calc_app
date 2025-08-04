@@ -5,6 +5,15 @@
       "expo-router"
     ],
     "name": "my-app",
-    "slug": "my-app"
+    "slug": "my-app",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "3d6cf1f9-6792-45e8-a701-78f24252a9d7"
+      }
+    },
+    "android": {
+      "package": "com.kamolbek.myapp"
+    }
   }
 }
